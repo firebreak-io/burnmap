@@ -15,7 +15,7 @@
   "dependencies": {
     "@burnmap/parser": "*",
     "@burnmap/shoot": "*",
-    "elkjs": "^0.11.1"
+    "elkjs": "^0.12.0"
   },
   "devDependencies": {
     "@types/node": "^25.9.1",
