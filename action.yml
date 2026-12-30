@@ -8,7 +8,7 @@ inputs:
     description: S3 bucket for the rendered PNG (private).
     required: true
   github-token:
-    description: Token used to post the PR comment (unused when comment: false).
+    description: "Token used to post the PR comment (unused when comment: false)."
     required: false
     default: ${{ github.token }}
   comment:
